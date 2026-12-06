@@ -1,0 +1,59 @@
+{
+  "checked_on": "2026-12-06",
+  "upstream_commit": "b6e281ef054b092c4c936d18bdeb3c6a73d9ec59",
+  "published_English_key_count": 37301,
+  "active_source_entries": 37305,
+  "missing_from_review": 0,
+  "retired_but_still_active": 0,
+  "new_upstream_commits_since_refresh": true,
+  "English_key_inventory_sha256": "445fb9e5e0f08965f9fd3f0b2f2496d46418d6884abbbb731aa1bbc9c11c3a22",
+  "unexpected_active_keys": 0,
+  "active_key_inventory_sha256": "f38e382d15d5f72974c3df0915a3bb54c5b407e20a60a3c4bf98bceedce39376",
+  "scope_note": "37,301 canonical published keys, plus3 existing keyed font labels verified in current PhotoCraft’s craft-libs pin and1 blendMode/Normal key supplied by the separate local TextureCraft companion patch.",
+  "supplemental_source_entries": [
+    {
+      "id": "sl-37322",
+      "catalog": "common",
+      "context": "@id",
+      "source": "fontPicker.classScript",
+      "english_label": "Script",
+      "source_url": "https://github.com/storytold/craft-libs/blob/a7fb3c3cd8e88628bf9edaf9ec07fb38c66b210e/crates/font-manager/src/picker.rs#L81",
+      "role": "Font-class label for Script faces, distinct from the Handwritten class and the writing-system selector."
+    },
+    {
+      "id": "sl-37323",
+      "catalog": "common",
+      "context": "@id",
+      "source": "fontPicker.scriptFilter",
+      "english_label": "Script",
+      "source_url": "https://github.com/storytold/craft-libs/blob/a7fb3c3cd8e88628bf9edaf9ec07fb38c66b210e/crates/font-manager/src/picker.rs#L93",
+      "role": "Writing-system filter heading for Latin/East Asian/Japanese/Thai/Indic scripts, not executable code or the Script font class."
+    },
+    {
+      "id": "sl-37324",
+      "catalog": "common",
+      "context": "@id",
+      "source": "fontsBrowse.script",
+      "english_label": "Script",
+      "source_url": "https://github.com/storytold/craft-libs/blob/a7fb3c3cd8e88628bf9edaf9ec07fb38c66b210e/crates/font-manager/src/panel/browse.rs#L79",
+      "role": "Font browser writing-system filter, next to Language and Any script. Not executable code or the Script typeface class."
+    },
+    {
+      "id": "sl-37325",
+      "catalog": "texturecraft",
+      "context": "blendMode",
+      "source": "Normal",
+      "english_label": "Normal",
+      "source_url": "https://github.com/storytold/texturecraft/blob/77d374a0555d6ca8b790ba3f6ac0d6a9e17c35eb/crates/ui-egui/src/generator_section_rows.rs#L177",
+      "role": "Ordinary layer/texture/axis blend operation, distinct from surface-normal vector data.",
+      "provenance": "Companion local source context patch texturecraft-normal-context.patch, not upstream yet."
+    }
+  ],
+  "latest_check_utc": "2026-12-06T11:48:27.649175+00:00",
+  "initial_upstream_commit": "877271a438d80e4904a8e95106c24899a925a64f",
+  "latest_upstream_delta": {
+    "new_English_keys": 0,
+    "retired_English_keys": 0,
+    "note": "Final fetch added seven commits affecting pt-br translations and attribution only; existing source inventory unchanged."
+  }
+}

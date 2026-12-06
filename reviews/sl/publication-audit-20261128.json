@@ -1,0 +1,34 @@
+{
+  "source_entries": 21106,
+  "candidate_options": 63318,
+  "current_independent_votes": 63318,
+  "selected_entries": 21106,
+  "literal_invariants": 322,
+  "three_way_ties_resolved": 175,
+  "original_common_rows_preserved": 373,
+  "protected_common_winners_applied_as_app_overrides": 71,
+  "effective_translation_checks": 28786,
+  "original_source_inventory_exact": true,
+  "no_redundant_overrides": true,
+  "catalog_rows": {
+    "cadcraft": 1177,
+    "common": 1280,
+    "craft-launcher": 347,
+    "filmcraft": 3099,
+    "pdfcraft": 2347,
+    "photocraft": 3388,
+    "vectorcraft": 4709,
+    "wordcraft": 2605
+  },
+  "native_speaker_review": false,
+  "completed_on": "2026-11-28",
+  "starting_repository_commit": "19358491340b9f33d618673de6bcd40108d9a775",
+  "validation": {
+    "candidate_structural_validation": "passed",
+    "rust_parser_all_candidate_rows": "passed (2026-11-27)",
+    "cargo fmt --all --check": "passed",
+    "cargo clippy --workspace --all-targets --all-features -- -D warnings": "passed",
+    "cargo test --workspace": "passed: 9 unit tests, 17 integration tests",
+    "git -c core.whitespace=-blank-at-eol diff --check": "passed; four source-matching trailing-space fragments retained"
+  }
+}

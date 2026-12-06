@@ -1,0 +1,7 @@
+{
+  "checked_on": "2026-12-06",
+  "valid_source_files": 121,
+  "unavailable_revisions": [],
+  "invalid_source_paths": [],
+  "scope_note": "Verifies immutable own-app English source path existence, not all semantic claims or all GUI coverage."
+}

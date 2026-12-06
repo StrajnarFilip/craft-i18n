@@ -1,0 +1,28 @@
+{
+  "status": "Committed companion change. Apply the patch from this evidence branch to prepare a TextureCraft PR. See checks for the baseline Clippy failures.",
+  "base_commit": "77d374a0555d6ca8b790ba3f6ac0d6a9e17c35eb",
+  "repository": "https://github.com/storytold/texturecraft",
+  "branch": "codex/sl-normal-context",
+  "patch": "texturecraft-normal-context.patch",
+  "context_entry": "sl-37325",
+  "generic_normal_entry": "sl-30774",
+  "required_for": "Accurate disambiguation of plain normal-vector labels and ordinary blend-mode labels",
+  "files_changed": [
+    "crates/ui-egui/src/i18n.rs",
+    "crates/ui-egui/src/dock.rs",
+    "crates/ui-egui/src/generator_section_rows.rs"
+  ],
+  "checks": {
+    "cargo fmt --all --check": "passed",
+    "cargo check --locked -p texturecraft-ui-egui --all-targets": "passed",
+    "cargo clippy --locked -p texturecraft-ui-egui --all-targets -- -D warnings": "failed in unchanged texturecraft-geom src/bvh.rs:489, clippy::nonminimal_bool; reproduced on clean base77d374a",
+    "cargo clippy --locked -p texturecraft-ui-egui --all-targets --no-deps -- -D warnings": "failed in unchanged ui-egui/src/gpu.rs:1081, layer_pick_list.rs:126, settings_window.rs:179; same3 warnings reproduced on clean base77d374a",
+    "cargo test --locked -p texturecraft-ui-egui --release i18n": "passed16 tests (8 unit,8 integration); one pre-existing ignored i18n snapshot was not run"
+  },
+  "baseline_clippy_reproduction": {
+    "commit": "77d374a0555d6ca8b790ba3f6ac0d6a9e17c35eb",
+    "result": "same nonminimal_bool failure in unchanged geom/src/bvh.rs:489",
+    "changed_crate_only": "same3 unchanged UI warnings reproduced with --no-deps"
+  },
+  "companion_commit": "71199d60dcff8a721e3688b46bbe44f90dfac5f8"
+}

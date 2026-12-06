@@ -1,0 +1,80 @@
+diff --git a/crates/ui-egui/src/dock.rs b/crates/ui-egui/src/dock.rs
+index 9b0e281..6548bb4 100644
+--- a/crates/ui-egui/src/dock.rs
++++ b/crates/ui-egui/src/dock.rs
+@@ -13,7 +13,7 @@ use texturecraft_engine::{CloneFrom, StackTarget, Tool};
+ 
+ use crate::TextureCraftApp;
+ use crate::brush_stroke_preview::BrushStrokePreview;
+-use crate::i18n::{n_, tr, trf};
++use crate::i18n::{n_, tr, tr_ctx, trf};
+ use crate::layer_panel::{effect_preview_size, effect_row_height, layer_preview_size, layer_row_height};
+ use crate::paint_section::PaintSection;
+ use crate::past_end::PastEnd;
+@@ -895,7 +895,7 @@ fn blend_controls(
+         for item in BlendMode::MENU {
+             match item {
+                 Some(item) => {
+-                    if ui.selectable_label(item == mode, tr(item.label())).clicked() {
++                    if ui.selectable_label(item == mode, tr_ctx("blendMode", item.label())).clicked() {
+                         picked = Some(item);
+                         ui.close();
+                     }
+diff --git a/crates/ui-egui/src/generator_section_rows.rs b/crates/ui-egui/src/generator_section_rows.rs
+index 40c5835..b70d20b 100644
+--- a/crates/ui-egui/src/generator_section_rows.rs
++++ b/crates/ui-egui/src/generator_section_rows.rs
+@@ -10,7 +10,7 @@ use crate::TextureCraftApp;
+ use crate::generator_input_card::input_card;
+ use crate::generator_input_slot::GeneratorInputSlot;
+ use crate::generator_params::{merged, section_params, texture_params};
+-use crate::i18n::tr;
++use crate::i18n::{tr, tr_ctx};
+ use crate::property_sheet::{PropertySheet, StackSlider};
+ use crate::theme::AXIS_COLORS;
+ 
+@@ -127,7 +127,7 @@ pub(crate) fn texture_card(app: &mut TextureCraftApp, sheet: &mut PropertySheet<
+             edited.grayscale = picked;
+             edit = Some(false);
+         }
+-        let blend = |blend: TextureBlend| tr(blend.label()).to_string();
++        let blend = |blend: TextureBlend| tr_ctx("blendMode", blend.label()).to_string();
+         if let (Some(picked), _) = sheet.dropdown(tr("Blending Mode"), edited.blend, &TextureBlend::ALL, blend, None) {
+             edited.blend = picked;
+             edit = Some(false);
+@@ -174,12 +174,12 @@ const EARLIER_NOISE_SCALE: std::ops::RangeInclusive<f32> = 0.1..=64.0;
+ /// The translated name of axis blending mode `blend`
+ fn axis_blend_label(blend: AxisBlend) -> &'static str {
+     match blend {
+-        AxisBlend::Normal => tr("Normal"),
+-        AxisBlend::Add => tr("Linear Dodge (Add)"),
+-        AxisBlend::Subtract => tr("Subtract"),
+-        AxisBlend::Multiply => tr("Multiply"),
+-        AxisBlend::AddSub => tr("Add/Sub"),
+-        AxisBlend::Max => tr("Max (Lighten)"),
++        AxisBlend::Normal => tr_ctx("blendMode", "Normal"),
++        AxisBlend::Add => tr_ctx("blendMode", "Linear Dodge (Add)"),
++        AxisBlend::Subtract => tr_ctx("blendMode", "Subtract"),
++        AxisBlend::Multiply => tr_ctx("blendMode", "Multiply"),
++        AxisBlend::AddSub => tr_ctx("blendMode", "Add/Sub"),
++        AxisBlend::Max => tr_ctx("blendMode", "Max (Lighten)"),
+     }
+ }
+ 
+diff --git a/crates/ui-egui/src/i18n.rs b/crates/ui-egui/src/i18n.rs
+index 0bc9f93..334b79b 100644
+--- a/crates/ui-egui/src/i18n.rs
++++ b/crates/ui-egui/src/i18n.rs
+@@ -130,6 +130,12 @@ pub fn tr(text: &str) -> &str {
+     I18N.t(lang, text)
+ }
+ 
++/// `text` in the current language, with a context that distinguishes its meaning.
++pub fn tr_ctx<'a>(context: &str, text: &'a str) -> &'a str {
++    let lang = shared_languages().get(CURRENT.get()).copied().unwrap_or(craft_i18n::Lang::EN);
++    I18N.tc(lang, context, text)
++}
++
+ /// Marks a static string for translation where it is defined (gettext's `N_`); it is translated
+ /// with [`tr`] where it is shown. The key test collects both.
+ pub const fn n_(text: &'static str) -> &'static str {

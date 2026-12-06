@@ -1,0 +1,8 @@
+{
+  "checked_on": "2026-12-06",
+  "candidate_sets_checked": 37305,
+  "candidate_rows_checked": 111915,
+  "snapshot_sha256": "9acbcb508fd127de0e4ec63153d930874e2b266651a4623b81209f2f9dedabab",
+  "errors": 0,
+  "status": "passed; all active current candidates validated"
+}

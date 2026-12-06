@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-12-06",
+  "side_votes_verified_and_merged": 6246,
+  "archived_stale_primary_votes_replaced": 25,
+  "current_completed_primary_votes_overwritten": 0,
+  "unreviewed_original_tail_and_supplemental_votes_added": 6221,
+  "new_candidate_revisions_awaiting_fresh_votes": 7,
+  "stale_ids": [
+    "sl-31171",
+    "sl-34132",
+    "sl-34856",
+    "sl-34885",
+    "sl-35067",
+    "sl-35786",
+    "sl-36907"
+  ],
+  "fixed_input_hashes_preserved": true,
+  "independent_side_assignments_disjoint": true
+}

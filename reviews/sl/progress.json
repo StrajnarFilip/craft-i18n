@@ -1,0 +1,48 @@
+{
+  "source_entries": 37305,
+  "drafted_entries": 37305,
+  "missing_drafts": 0,
+  "literal_invariants": 479,
+  "candidate_problems": 0,
+  "catalogs_drafted": {
+    "cadcraft": 1504,
+    "common": 1294,
+    "pdfcraft": 5065,
+    "wordcraft": 3232,
+    "vectorcraft": 11254,
+    "craft-launcher": 345,
+    "photocraft": 4843,
+    "filmcraft": 3813,
+    "anicraft": 1697,
+    "deckcraft": 1479,
+    "effectcraft": 1226,
+    "stencilcraft": 409,
+    "texturecraft": 1111,
+    "designcraft": 7,
+    "gridcraft": 25,
+    "lightcraft": 1
+  },
+  "votes": {
+    "1": 37305,
+    "2": 37305,
+    "3": 37305
+  },
+  "current_votes": {
+    "1": 37305,
+    "2": 37305,
+    "3": 37305
+  },
+  "fully_reviewed_entries": 37305,
+  "three_way_ties": 263,
+  "unresolved_ties": 0,
+  "stale_votes": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "current_rejections": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+  }
+}
