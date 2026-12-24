@@ -28,7 +28,7 @@
 	({s} not exported: {first})	(ni izvoženo: {s}; prvo: {first})
 	+ Dictionary	+ Črkovalni slovar
 	+ Page {p}	+ Stran {p}
-	+Bin	+Dodaj binarno gradivo
+	+Bin	+Bin
 	+LOC	+LOC
 	, Expires:	, Poteče:
 	, Expires: 	, Poteče: 
@@ -4702,5 +4702,4 @@ document scrollbar width	Wide	Široka
 	… and {} more on this page	… in še {} na tej strani
 	…or paste the raw text here; # headings, - bullets	…ali tukaj prilepite neoblikovano besedilo; # za naslove, - za alineje
 	− Page {p}	− Stran {p}
-	−Bin	−Binarni viri
 	−LOC	−LOC

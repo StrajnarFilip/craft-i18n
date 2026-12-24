@@ -106,7 +106,7 @@
 	Back view	Pogled od zadaj
 	Backface culling	Izločanje hrbtnih ploskev
 	Bake an ID map (F8) to pick colors from the mesh.	Izračunajte karto ID (F8), da izbirate barve iz mreže.
-	Bake Mesh Maps	Zapeči teksturne mape mreže
+	Bake Mesh Maps	Izračunaj karte mreže
 	Bake mesh maps	Izračunaj karte mreže
 	Bake mesh maps (F8) for curvature, AO and thickness based generators.	Izračunajte karte mreže (F8) za generatorje, ki temeljijo na ukrivljenosti, AO in debelini.
 	Bake Selected Textures ({n})	Izračunaj izbrane teksture ({n})
@@ -311,7 +311,7 @@
 	Draw snapped straight lines	Nariši ravne črte s samodejnim pripenjanjem
 	Draws {name} of texture set "{set}". Edits to the source show in every instance.	Izriše {name} iz nabora tekstur »{set}«. Spremembe vira so vidne v vsakem primerku.
 	Drop an image from the Assets panel here to use it as the stencil	Sem spustite sliko s plošče Viri, da jo uporabite kot šablono
-	Drop an image from the Assets panel here to use it as this mesh map	Za to mapo mrežnega modela sem odložite sliko s plošče Viri
+	Drop an image from the Assets panel here to use it as this mesh map	Sem spustite sliko s plošče Viri, da jo uporabite kot karto mreže
 	Dry streaks	Suhe proge
 	Duplicate effect	Podvoji učinek
 	Duplicate layer(s)	Podvoji plasti
@@ -385,7 +385,7 @@
 	Fit the input range to the histogram	Prilagodi vhodni razpon histogramu
 	Flatten layer	Splošči plast
 	Flip the copy's image	Zrcalno obrni sliko kopije
-	Flips the image's green channel, for normal maps made with Y pointing down	Invertira zeleni kanal pri mapah normal, ustvarjenih z navzdol usmerjeno osjo Y
+	Flips the image's green channel, for normal maps made with Y pointing down	Pri kartah normal z navzdol usmerjeno osjo Y obrne zeleni kanal slike
 	Flow	Pretok
 	Flow and opacity	Pretok in prekrivnost
 	Flow jitter	Naključno spreminjanje pretoka
@@ -393,9 +393,9 @@
 	Focus: show only the active texture set	Izolirani pogled: le trenutni teksturni nabor
 	Fold or unfold these effects	Strni ali razširi te učinke
 	Folders	Mape
-	Follow Newest Map	Prikazuj zadnjo izdelano mapo
+	Follow Newest Map	Prikazuj zadnjo izdelano karto
 	Follow path	Sledi poti
-	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export	Za celoten projekt: način branja slik map normal, nastavljenih kot mape mrežnega modela (po spremembi jih znova nastavite), in privzeta nastavitev za izvoz
+	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export	Za celoten projekt: način branja slik kart normal, nastavljenih kot karte mreže (po spremembi jih znova nastavite), in privzeta nastavitev za izvoz
 	Frame texture set	Prilagodi pogled naboru tekstur
 	Free and open source (MIT OR Apache-2.0), written in Rust.	Prost in odprtokoden (MIT OR Apache-2.0), napisan v Rustu.
 	From template	Iz predloge
@@ -472,7 +472,7 @@
 	Image: {name}	Slika: {name}
 	Import a template (.json)	Uvozi predlogo (.json)
 	Import an image (File > Import resources) to project it onto the mesh.	Uvozite sliko (Datoteka > Uvozi vire), da jo projicirate na mrežni model.
-	Import baked maps	Uvozi zapečene mape
+	Import baked maps	Uvozi izračunane karte
 	Import HDR...	Uvozi HDR...
 	Import images to use them in fills and masks	Uvozite slike za uporabo v polnilih in maskah
 	Import material...	Uvozi material...
@@ -590,7 +590,7 @@
 	Mesh Map Settings	Nastavitve kart mreže
 	Mesh map: {map}	Karta mreže: {map}
 	Mesh maps	Karte mreže
-	Mesh maps baked	Mape modela so zapečene
+	Mesh maps baked	Karte mreže so izračunane
 	Mesh Normals Based	Na podlagi normal mreže
 	Meshes	Mrežni modeli
 	metal	kovinskost
@@ -642,8 +642,8 @@ blendMode	Normal	Običajno
 	Normal DirectX	Karta normal DirectX
 	Normal from height	Karta normal iz višine
 	Normal Invert	Obrni normale
-	Normal map combine	Združevanje map normal
-	Normal map detail	Podrobnosti mape normal
+	Normal map combine	Združevanje kart normal
+	Normal map detail	Podrobnosti karte normal
 	Normal map format	Oblika karte normal
 	Normal map inverse detail	Obrnjene podrobnosti karte normal
 	Normal OpenGL	Normale v zapisu OpenGL
@@ -779,7 +779,7 @@ blendMode	Normal	Običajno
 	Raw curvature	Neobdelana ukrivljenost
 	Re-cook	Znova izračunaj
 	Read the mesh file again, keeping the layers and painted strokes	Znova preberi datoteko mreže in ohrani plasti ter naslikane poteze
-	Reads the curvature map as baked: changing the mode or a size turns detail sizes on.	Mapo ukrivljenosti bere takšno, kot je zapečena: sprememba načina ali velikosti vklopi velikosti podrobnosti.
+	Reads the curvature map as baked: changing the mode or a size turns detail sizes on.	Karto ukrivljenosti bere tako, kot je bila izračunana. Če spremenite način ali velikost, se vklopi možnost »Velikosti podrobnosti«.
 	Ready	Pripravljeno
 	Rebind any menu item, tool or command	Določi novo bližnjico poljubnemu elementu menija, orodju ali ukazu
 	Recent projects	Nedavni projekti
