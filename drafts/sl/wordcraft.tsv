@@ -584,6 +584,7 @@ numerals	Hindi
 	Language packs need the font store folder, and there is none on this computer.
 	Largest Only
 	Lasso Select
+	Last Modified
 	Last, First; Last, First
 	Latin text font:
 	Latvian
@@ -1097,7 +1098,7 @@ spacing	Open
 	Strong
 	Structure Actions
 	Studio cover
-	Studio handbook (sample)
+	Studio handbook
 	Styles Pane Position
 	Subentry:
 	Submit print job
@@ -1324,9 +1325,11 @@ numerals	System
 	{name} is protected with a password.
 	{name} options
 	{n} entries marked.
+@plural	{n} h ago|{n} h ago
 	{n} KB
 	{n} lines
 	{n} MB
+@plural	{n} min ago|{n} min ago
 	{paper}   {width} × {height}
 	{width} × {height} pixels
 	{words} words

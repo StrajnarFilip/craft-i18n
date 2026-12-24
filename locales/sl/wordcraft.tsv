@@ -1319,6 +1319,7 @@ numerals	Hindi	Arabsko-indijske števke
 	Last	Zadnji
 	Last Column	Zadnji stolpec
 	Last commit	Zadnja potrditev
+	Last Modified	Zadnja sprememba
 	Last Name	Priimek
 	Last Record	Zadnji zapis
 	Last, First; Last, First	Priimek, ime; priimek, ime
@@ -2413,7 +2414,7 @@ spacing	Open	Zračno
 	Structure Actions	Ukazi za strukture
 	Structures	Strukture
 	Studio cover	Naslovnica studia
-	Studio handbook (sample)	Priročnik studia (vzorec)
+	Studio handbook	Priročnik studia
 	Style based on:	Slog temelji na:
 	Style Inspector	Pregledovalnik slogov
 	Style name:	Ime sloga:
@@ -2873,3 +2874,7 @@ preview	Title	Naslov
 	✓ None	✓ Brez
 	➕ New comment	➕ Nov komentar
 	📂  Browse…	📂  Prebrskaj…
+
+@id	age.nowShort	pravkar
+@plural	{n} h ago|{n} h ago	pred {n} h|pred {n} h|pred {n} h|pred {n} h
+@plural	{n} min ago|{n} min ago	pred {n} min|pred {n} min|pred {n} min|pred {n} min
