@@ -513,7 +513,6 @@
 	Keyboard shortcuts	Tipkovne bližnjice
 	Last	Zadnji
 	Last commit	Najnovejša potrditev sprememb
-	Later	Pozneje
 	Layer mask	Maska plasti
 	Layer memory: {mb} MB	Poraba pomnilnika plasti: {mb} MB
 	Layers	Sloji
@@ -637,7 +636,6 @@
 	Noise amount	Količina šuma
 	Noise scale	Merilo šuma
 	none	brez
-	Normal	Normale
 blendMode	Normal	Običajno
 	Normal DirectX	Karta normal DirectX
 	Normal from height	Karta normal iz višine
@@ -780,12 +778,11 @@ blendMode	Normal	Običajno
 	Re-cook	Znova izračunaj
 	Read the mesh file again, keeping the layers and painted strokes	Znova preberi datoteko mreže in ohrani plasti ter naslikane poteze
 	Reads the curvature map as baked: changing the mode or a size turns detail sizes on.	Karto ukrivljenosti bere tako, kot je bila izračunana. Če spremenite način ali velikost, se vklopi možnost »Velikosti podrobnosti«.
-	Ready	Pripravljeno
 	Rebind any menu item, tool or command	Določi novo bližnjico poljubnemu elementu menija, orodju ali ukazu
 	Recent projects	Nedavni projekti
 	Records the stack up to this layer. Fill effects in masks (and fill layers) above can read it as a source.	Zabeleži sklad do tega sloja. Polnilni učinki v maskah in polnilni sloji nad njim ga lahko berejo kot vir.
 	Rectangle fill	Zapolnitev s pravokotnikom
-	Redo	Uveljavi
+	Redo	Znova uveljavi
 	Reimport mesh	Znova uvozi mrežo
 	Relative to Bounding Box	Glede na omejitveni okvir
 	Relative to Low Mesh	Relativno glede na nizkopoligonsko mrežo

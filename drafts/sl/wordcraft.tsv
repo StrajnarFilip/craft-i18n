@@ -99,7 +99,6 @@ numerals	Arabic
 	Automatic Table 2 (2 levels)
 	Automatically add words to list (First Letter)
 	Automatically add words to list (INitial CAps)
-	AutoSave documents you have saved in WordCraft
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.
 	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.
 	AutoSave saves every change to the file (needs a saved document)

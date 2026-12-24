@@ -742,7 +742,6 @@ dash style	Dash	Črtkano
 	Last commit	Najnovejša potrditev sprememb
 	Last Slide	Zadnji diapozitiv
 	Last Slide Viewed	Nazadnje ogledana prosojnica
-	Later	Pozneje
 	Layers	Sloji
 	Layout Placeholders	Ograde postavitve
 	Layouts	Postavitve
@@ -1081,13 +1080,12 @@ dash style	Dash	Črtkano
 	Reading the file: {seconds} s	Branje datoteke: {seconds} s
 	Reading View	Pogled za branje
 	Reading\nView	Pogled\nza branje
-	Ready	Pripravljeno
 	Recolor	Prebarvaj
 	Record	Snemaj
 	Recording narration needs audio capture (coming soon)	Snemanje pripovedi zahteva zajem zvoka (kmalu na voljo)
 	Recover Unsaved Presentations	Obnovi neshranjene predstavitve
 	Red Pen	Rdeče pero
-	Redo	Uveljavi
+	Redo	Znova uveljavi
 	Reflection	Odsev
 	Regroup	Ponovno združi v skupino
 	Rehearse\nTimings	Vadi\nčasovni potek

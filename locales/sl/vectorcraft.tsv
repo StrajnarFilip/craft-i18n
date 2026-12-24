@@ -2699,7 +2699,7 @@ swatch	Cyan Green	Ciansko zelena
 @msg	date `{d}`: YYYY-MM-DD	datum `{d}`: YYYY-MM-DD
 @msg	Date.prototype method called on a value that is not a Date object	Metoda Date.prototype je bila poklicana na vrednosti, ki ni objekt Date
 	Dawn	Zora
-@msg	DCS files can only be placed linked: use File › Place with Link on	Datoteke DCS je mogoče postaviti samo s povezavo: uporabite Datoteka › Postavi z vključeno možnostjo Povezava
+@msg	DCS files can only be placed linked: use File › Place with Link on	Datoteke DCS lahko umestite le kot povezane datoteke. Izberite Datoteka › Umesti in vklopite možnost »Poveži«
 	De-Interlace…	Odstrani prepletanje…
 	Decimal-Justified Tab	Decimalno poravnani tabulator
 	Decimal:	Decimalna mesta:
@@ -3513,7 +3513,7 @@ arrowhead	Feather	Pero
 	File SHA-256: {hash}	SHA-256 datoteke: {hash}
 @msg	file version {0} is newer than this VectorCraft supports ({VERSION})	VectorCraft podpira različico {VERSION}, datoteka pa je novejša ({0})
 	File {n} of {total}	Datoteka {n} od {total}
-	File › Place… brings in an image, linked or embedded.	Datoteka › Postavi… vstavi sliko kot povezano ali vdelano.
+	File › Place… brings in an image, linked or embedded.	Datoteka › Umesti… vstavi sliko kot povezano ali vdelano.
 @msg	File.seek: takes a position and a mode	File.seek: potrebuje položaj in način
 @msg	File.seek: the mode must be 0, 1 or 2	File.seek: način mora biti 0, 1 ali 2
 @msg	File.seek: the position must be a finite number	File.seek: položaj mora biti končno število
@@ -4189,7 +4189,7 @@ effect	Horizontal	Vodoravno
 	HTML and Images	HTML in slike
 @msg	HTML Text applies to object slices of type only	Besedilo HTML velja samo za izseke besedilnih objektov
 	Hue	Barvni ton
-	Hue Clockwise	Barvni ton v smeri urinega kazalca
+	Hue Clockwise	Barvni ton v smeri urnega kazalca
 	Hue Counterclockwise	Barvni ton v nasprotni smeri urnega kazalca
 	Hue Jitter:	Naključno spreminjanje tona:
 	Hue ring	Obroč barvnih tonov
@@ -4650,7 +4650,6 @@ digits	Kannada	Kanareške števke
 	Last Effect…	Nazadnje uporabljeni učinek…
 	Last Page	Zadnja stran
 	Last Surface	Zadnja površina
-	Later	Pozneje
 	Latin	Latinica
 	Latin Extended	Razširjena latinica
 	Latin-1 Supplement	Dodatek Latin-1
@@ -6817,7 +6816,6 @@ swatch	Radial White, Black	Radialni preliv bela–črna
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	Branje posredovanih objektov in nastavitev, risalnih plošč, plasti ter vzorcev dokumenta
 @msg	read-only field '{field}' changed	polje samo za branje '{field}' se je spremenilo
 	Reads or sets environment variables	Bere ali nastavlja okoljske spremenljivke
-	Ready	Pripravljeno
 	Real World:	Dejanske mere:
 	Real-time Drawing and Editing	Risanje in urejanje v realnem času
 	Rearrange	Prerazporedi
@@ -8846,7 +8844,7 @@ file-filter	Templates	Predloge
 @msg	the layers can't be read ({e}): the file was placed as its merged image	plasti ni mogoče prebrati ({e}): datoteka je postavljena kot združena slika
 @msg	the layers hold no art to mask	plasti nimajo grafike za maskiranje
 @msg	the Layers panel is not shown	plošča Sloji ni prikazana
-@msg	the Layers panel's search, filter or Show Layers Only hides its row	vrstica je skrita zaradi iskanja, filtra ali možnosti Pokaži samo plasti v plošči Plasti
+@msg	the Layers panel's search, filter or Show Layers Only hides its row	vrstica je skrita zaradi iskanja, filtra ali možnosti »Prikaži samo sloje« na plošči Sloji
 @msg	the layout moved	postavitev se je premaknila
 @msg	the length cannot be redefined	dolžine ni mogoče znova definirati
 @msg	the library has a group `{name}` already	knjižnica že ima skupino `{name}`
@@ -9251,7 +9249,7 @@ file-filter	Templates	Predloge
 @msg	this is a compiled script, which cannot be run; use its source text	to je prevedeni skript, ki ga ni mogoče zagnati; uporabite izvorno besedilo
 @msg	this is a DWG drawing, which can't be read: save it from the CAD app as a DXF and open that	to je risba DWG, ki je ni mogoče prebrati: v programu CAD jo shranite kot DXF in odprite to datoteko
 @msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	to je risba DWG, ki je ni mogoče prebrati: v programu CAD jo shranite kot ASCII DXF in odprite to datoteko
-@msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	to je PostScript (.ai v starejši obliki ali brez združljivosti PDF oziroma datoteka EPS), ne PDF: Datoteka › Odpri in Datoteka › Postavi ga prebereta kot EPS
+@msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	to je PostScript (.ai v starejši obliki ali brez združljivosti PDF oziroma datoteka EPS), ne PDF: Datoteka › Odpri in Datoteka › Umesti ga prebereta kot EPS
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	te datoteke PostScript (.ai v starejši obliki ali brez združljivosti PDF oziroma EPS) še ni mogoče odpreti: shranite jo kot PDF, s PDF združljiv .ai ali SVG
 @msg	this is not a PostScript file	to ni datoteka PostScript
 @msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	to ni logotip z enotnimi barvnimi ploskvami ({_1} % njegovih polnih območij se ujema z nekaj enotnimi barvami), zato bi način za logotipe s polnimi barvami prelive spremenil v lise. Uporabite barvni način

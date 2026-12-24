@@ -137,7 +137,6 @@
 	Lasso Select	Izbor z lasom
 	Last	Zadnji
 	Last commit	Najnovejša potrditev sprememb
-	Later	Pozneje
 	Layer	Plast
 	Library…	Knjižnica…
 	Line delta	Razlika v vrsticah
@@ -208,7 +207,6 @@
 	PRs	Zahteve za združitev
 	Quit	Končaj
 	Rasterize…	Rasteriziraj…
-	Ready	Pripravljeno
 	Recent ({count})	Nedavno ({count})
 	Recent Fonts	Nedavno uporabljene pisave
 	Recolor	Spremeni barve
@@ -230,7 +228,7 @@
 	Reveal in Finder	Pokaži v Finderju
 	Reverse Path Direction	Obrni smer poti
 	Rotate 180°	Zasukaj za 180°
-	Rotate 90° Clockwise	Zavrti za 90° v smeri urinega kazalca
+	Rotate 90° Clockwise	Zavrti za 90° v smeri urnega kazalca
 	Rotate View	Zasukaj pogled
 	Rotate view	Zavrti pogled
 	Rotate:	Zasukaj:

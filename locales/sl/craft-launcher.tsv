@@ -160,7 +160,6 @@ month	Jun	junij
 	Last	Zadnji
 	Last commit	Najnovejša potrditev sprememb
 	Last updated: {date}	Zadnja posodobitev: {date}
-	Later	Pozneje
 	Latest	Najnovejše
 column	Latest	Najnovejša
 	Latest release	Najnovejša izdaja
@@ -209,9 +208,9 @@ effectcraft	Motion graphics and visual effects	Gibljiva grafika in vizualni uči
 	Not checked yet	Še ni preverjeno
 	Not installed	Ni nameščeno
 	Notify me when an installed app has an update	Obvesti me o posodobitvah nameščenih aplikacij
-month	Nov	nov.
+month	Nov	november
 	Number	Število
-month	Oct	okt.
+month	Oct	oktober
 	On Linux, custom folders use AppImage format.	V Linuxu mape po meri uporabljajo obliko AppImage.
 	Only when I ask	Samo na mojo zahtevo
 	Opacity:	Neprosojnost:
@@ -238,11 +237,10 @@ deckcraft	Presentations and slide shows	Predstavitve in diaprojekcije
 	Questions, ideas and news from the ArtCraft team	Vprašanja, zamisli in novice ekipe ArtCraft
 	Quit ArtCraft Launcher	Končaj program ArtCraft Launcher
 pdfcraft	Reading, organizing and protecting PDFs	Pregledovanje, organiziranje ter varovanje PDF-jev
-	Ready	Pripravljeno
 	Recently updated	Nedavno posodobljeno
 	Reconnecting…	Ponovno povezovanje…
 soundcraft	Recording, editing and mixing audio	Snemanje, urejanje in mešanje zvoka
-	Redo	Uveljavi
+	Redo	Znova uveljavi
 	Reinstall	Znova namesti
 	Release notes	Opombe ob izdaji
 	Released	Izdano
@@ -265,7 +263,7 @@ column	Released	Izdano
 	Running in the background	Deluje v ozadju
 	Search apps	Poišči programe
 	Sent to {printer}	Poslano tiskalniku {printer}
-month	Sep	sep.
+month	Sep	september
 @id	settings.open	Nastavitve
 @id	settings.quit	Končaj
 	Show	Prikaži

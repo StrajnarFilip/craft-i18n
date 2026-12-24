@@ -578,7 +578,7 @@
 	Clips	Posnetki
 	Clock Wipe	Urni prehod
 	Clock Wipe (Legacy)	Urni prehod (staro)
-	Clockwise	V smeri urinega kazalca
+	Clockwise	V smeri urnega kazalca
 	Close All Other Projects	Zapri vse druge projekte
 	Close All Projects	Zapri vse projekte
 	Close Bin	Zapri zbirko
@@ -1497,7 +1497,6 @@
 	Last commit	Najnovejša potrditev sprememb
 	Last recovery copy {j}	Zadnja obnovitvena kopija {j}
 	Latch	Zadrževalni način
-	Later	Pozneje
 	Lavender	Sivkino vijolična
 	Layer Name	Ime plasti
 	Learning	Učenje
@@ -2261,7 +2260,6 @@
 	Razor Tool	Orodje za rezanje
 	Read	Branje
 	Read Video Scopes	Preberi meritve videosignala
-	Ready	Pripravljeno
 	Rec. 2100	Rec. 2100
 	Rec. 601	Rec. 601
 	Rec. 709	Rec. 709

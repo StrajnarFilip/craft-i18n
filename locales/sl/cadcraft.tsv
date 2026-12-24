@@ -542,7 +542,6 @@ menu	Draw	Risanje
 	Largest array	Največje polje
 	Last	Zadnji
 	Last commit	Najnovejša potrditev sprememb
-	Later	Pozneje
 	Layer contains objects (double-click to make current)	Na sloju so objekti (dvoklik: nastavi kot trenutni sloj)
 	Layer Delete	Izbriši sloj
 	Layer is empty (double-click to make current)	Na sloju ni objektov (dvoklik: nastavi kot trenutni sloj)
@@ -833,7 +832,6 @@ menu	Modify	Spreminjanje
 	Raster Images	Rastrske slike
 	Ray	Poltrak
 	Read-only	Samo za branje
-	Ready	Pripravljeno
 	Realtime	V realnem času
 	Reassociate Dimensions	Znova poveži kote
 	Recalculate Table Formulas	Znova izračunaj formule v tabeli
@@ -842,7 +840,7 @@ menu	Modify	Spreminjanje
 	Recover...	Obnovi...
 	Rectangular Array	Pravokotno polje
 	Rectangular snap	Prijemanje na pravokotno mrežo
-	Redo	Uveljavi
+	Redo	Znova uveljavi
 	Redo (⇧⌘Z)	Uveljavi (⇧⌘Z)
 	Redraw	Znova izriši
 	Reference Manager	Upravitelj sklicev

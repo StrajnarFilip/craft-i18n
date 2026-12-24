@@ -735,7 +735,6 @@ left channel	L	L
 	Last	Zadnji
 	Last commit	Najnovejša potrditev sprememb
 	Last frame	Zadnja sličica
-	Later	Pozneje
 	Later keeps them: File › Recover Autosaved Documents… brings this back.	Možnost Pozneje jih ohrani: Datoteka › Obnovi samodejno shranjene dokumente… znova odpre ta prikaz.
 	Layer Colour	Barva plasti
 	Layer colour	Barva plasti
@@ -1168,7 +1167,6 @@ right channel	R	D
 	Read times in frames	Prikazuj čas v sličicah
 	Read times in seconds	Prikaži čase v sekundah
 	Reading the sound…	Branje zvoka…
-	Ready	Pripravljeno
 	Recoloured the fill. {undo} to undo.	Barva polnila je spremenjena. Za razveljavitev uporabite {undo}.
 	Recover Autosaved Documents…	Obnovi samodejno shranjene dokumente…
 	Recover unsaved work	Obnovi neshranjeno delo
@@ -1176,7 +1174,7 @@ right channel	R	D
 	Red multiplier	Množilni faktor rdeče barve
 	Red offset	Odmik rdeče barve
 	Redid {action}	Ponovno uveljavljeno: {action}
-	Redo	Uveljavi
+	Redo	Znova uveljavi
 	Regular expression	Regularni izraz
 	Release	Sprostitev
 	Releases	Izdaje

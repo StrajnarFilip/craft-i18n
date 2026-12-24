@@ -1096,8 +1096,6 @@ certificate	Issuer
 	Its security settings don't allow copying pages
 calendar date	January
 	JavaScript and actions
-	JavaScript is turned off (Preferences → JavaScript).
-	JavaScript is turned off (Preferences ▸ JavaScript).
 	JavaScript is turned off by your administrator.
 	JBIG2 (lossless)
 	Joins line breaks and reduces the font size only if needed to fit the box.
@@ -1789,8 +1787,6 @@ review-suggestion	Replacement text
 	Rotate page {label} counterclockwise
 	Rotate pages clockwise
 	Rotate pages counterclockwise
-	Rotate the selected pages clockwise
-	Rotate the selected pages counterclockwise
 	Rotate view clockwise
 	Rotate view clockwise (⇧⌘+)
 	Rotate view counterclockwise

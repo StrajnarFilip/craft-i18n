@@ -55,10 +55,10 @@
 	; 1 page skipped	; preskočena je 1 stran
 	; 1 signed file kept its images	; 1 podpisana datoteka je ohranila slike
 	; cancelled — {n} files were not run	; preklicano — neobdelane datoteke: {n}
-	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; pretvorjeno v {level}, vendar še ni vse skladno ({first}); glejte Uporabi standarde PDF ▸ Shrani kot PDF/A
+	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; pretvorjeno v {level}, vendar še ni vse skladno ({first}); glejte »Prilagodi dokument standardom PDF > Shrani kot PDF/A«
 	; corrected {n} pages	; število popravljenih strani: {n}
 	; failed: {list}	; ni uspelo: {list}
-	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; skladnost s PDF/A še ni dosežena: {list} (odprite jih v Uporabi standarde PDF ▸ Shrani kot PDF/A)
+	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; skladnost s PDF/A še ni dosežena: {list} (odprite jih v meniju »Prilagodi dokument standardom PDF > Shrani kot PDF/A«)
 	; not saved as {level}: {why}	; ni shranjeno kot {level}: {why}
 	; saved as {level}	; shranjeno kot {level}
 	; skipped: {n}	; preskočeno: {n}
@@ -1281,7 +1281,7 @@ key	Delete	Delete
 	Each page on its own sheet, named Page 1, Page 2…	Vsaka stran na svojem listu, poimenovanem Stran 1, Stran 2…
 	Each page prints on the standard sheet it matches (A4, US Letter, …); pages of another size print on the paper above. Only with Size.	Vsaka stran se natisne na ustrezen standardni list (A4, US Letter, …); druge velikosti se natisnejo na zgoraj izbrani papir. Samo pri možnosti Velikost.
 	Each set is a text file in	Vsak nabor je besedilna datoteka v
-	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Vsak nabor je besedilna datoteka v mapi naborov vodil (Nastavitve ▸ Enote in vodila ▸ Odpri mapo). Uredite ga v poljubnem urejevalniku besedil, pošljite drugim ali njihovega spustite v mapo, nato kliknite Znova naloži. Razdalje se merijo od roba, ki ga navedete, zato nabor ustreza tudi drugim velikostim strani.
+	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Vsak nabor je besedilna datoteka v mapi naborov vodil (Nastavitve > Enote in vodila > Odpri mapo). Uredite ga v poljubnem urejevalniku besedil, pošljite drugim ali njihovega spustite v mapo, nato kliknite Znova naloži. Razdalje se merijo od roba, ki ga navedete, zato nabor ustreza tudi drugim velikostim strani.
 	Earlier in calculation order	Prej v vrstnem redu izračunov
 	Earlier in tab order	Prej v zaporedju tabulatorja
 	earlier saves are still waiting for the website	prejšnja shranjevanja še čakajo na spletno mesto
@@ -1918,8 +1918,8 @@ calendar date	January	januarja
 	JavaScript and actions	JavaScript in dejanja
 	JavaScript Console	Konzola JavaScript
 	JavaScript console…	Konzola JavaScript…
-	JavaScript is turned off (Preferences → JavaScript).	JavaScript je izklopljen (Nastavitve → JavaScript).
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript je izklopljen (Nastavitve ▸ JavaScript).
+	JavaScript is turned off (Preferences → JavaScript).	JavaScript je izklopljen (Nastavitve > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript je izklopljen (Nastavitve > JavaScript).
 	JavaScript is turned off by your administrator.	Skrbnik je onemogočil JavaScript.
 	JavaScript, e.g. getField("total").value	JavaScript, npr. getField("total").value
 	JBIG2 (lossless)	JBIG2 (brezizgubno)
@@ -1970,7 +1970,6 @@ certificate	Key usage	Uporaba ključa
 	Last	Zadnji
 	Last commit	Najnovejša potrditev sprememb
 	Last page	Zadnja stran
-	Later	Pozneje
 	Later in calculation order	Pozneje v vrstnem redu izračunov
 	Later in tab order	Premakni pozneje v vrstnem redu tabulatorja
 	Latin (accented)	Latinica z diakritičnimi znamenji
@@ -2108,7 +2107,7 @@ calendar date	March	marca
 	Marked	Označeno
 	MarkInfo Suspects is true: the tags are marked as unreliable	MarkInfo Suspects je true: oznake so označene kot nezanesljive
 	Marks	Oznake
-	Marks do not remove content. Select Redact all, then save.	Vsebina po označitvi ostane. Izberite Trajno odstrani vse označeno in dokument shranite.
+	Marks do not remove content. Select Redact all, then save.	Vsebina po označitvi ostane. Izberite »Odstrani vso označeno občutljivo vsebino« in nato shranite dokument.
 	Markup	Označevanje
 	Markup text	Označi besedilo
 	Marquee Zoom	Povečava z izbiro območja
@@ -2890,7 +2889,6 @@ certificate	Public key	Javni ključ
 	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	Bere {names}, ki berejo nazaj iz tega polja. Noben vrstni red ne odpravi zanke: spremenite eno od formul.
 	Reads {name}, which calculates later, so it shows an old value.	Bere polje {name}, ki se izračuna pozneje, zato kaže staro vrednost.
 	Reads {name}, which the form doesn't have, so it gets no value there.	Uporablja {name}, vendar to polje v obrazcu manjka, zato od njega ne prejme vrednosti.
-	Ready	Pripravljeno
 	Real length	Dejanska dolžina
 	Reason	Razlog
 	Reason: 	Razlog: 
@@ -3117,7 +3115,7 @@ review-suggestion	Replacement text	Nadomestno besedilo
 	Right Header Text	Besedilo v desnem delu glave
 	Right to left (RTL)	Z desne proti levi (RTL)
 	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	Z desnim klikom na vodilo izberite barvo, Lastnosti… (barva, debelina, oznaka, vsaka stran) ali Izbriši. Lastnosti odpre tudi dvoklik.
-	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Desni klik na ravnilu ▸ Shrani vodila kot nabor… shrani vodila, enoto in po želji mrežo z imenom in bližnjico. {first} … {last} pokaže in skrije nabor nad katerim koli dokumentom; Uredi v dokumentu ga spremeni nazaj v premična vodila.
+	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Desni klik na ravnilu > Shrani vodila kot nabor… shrani vodila, enoto in po želji mrežo z imenom in bližnjico. {first} … {last} pokaže in skrije nabor nad katerim koli dokumentom; Uredi v dokumentu ga spremeni nazaj v premična vodila.
 	Right-to-left page order	Vrstni red strani od desne proti levi
 	Right-to-left page order in two-page view	Vrstni red strani od desne proti levi v pogledu dveh strani
 	Right-to-left text	Besedilo od desne proti levi
@@ -3140,8 +3138,8 @@ review-suggestion	Replacement text	Nadomestno besedilo
 	Rotate pages clockwise	Zavrti strani v smeri urnega kazalca
 	Rotate pages counterclockwise	Zavrti strani v nasprotni smeri urnega kazalca
 	Rotate pages…	Zavrti strani…
-	Rotate the selected pages clockwise	Izbrane strani zasukaj v smeri urinega kazalca
-	Rotate the selected pages counterclockwise	Zavrti izbrane strani v nasprotni smeri urinega kazalca
+	Rotate the selected pages clockwise	Zavrti izbrane strani v smeri urnega kazalca
+	Rotate the selected pages counterclockwise	Zavrti izbrane strani v nasprotni smeri urnega kazalca
 	Rotate view	Zavrti pogled
 	Rotate view clockwise	Zavrti pogled v smeri urnega kazalca
 	Rotate view clockwise ({key})	Zavrti pogled v smeri urnega kazalca ({key})
@@ -3586,7 +3584,7 @@ scroll speed	Slow	Počasi
 key	Space	Preslednica
 	Space Audit	Pregled porabe prostora
 	Spacing between copies	Razmik med kopijami
-	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Za razmik, odmik, dodatne delitve, barvo in debelino odprite Nastavitve ▸ Enote in vodila.
+	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Za razmik, odmik, dodatne delitve, barvo in debelino odprite Nastavitve > Enote in vodila.
 	spans two paragraphs	sega čez dva odstavka
 	Speed:	Hitrost:
 	Spelling checks stay on this device.	Črkovanje se preverja samo na tej napravi.
@@ -3651,7 +3649,7 @@ action wizard	Start	Začni
 	Strong	Močno
 	Structure Info	Podatki o zgradbi
 	Structure type {} doesn't map to a standard type	Strukturni tip {} nima preslikave v standardni tip
-calendar weekday	Su	ned
+calendar weekday	Su	Ne
 certificate	Subject	Imetnik potrdila
 	Submit a form	Pošlji obrazec
 	Submit a form with GET	Obrazec oddaj z metodo GET
@@ -3747,7 +3745,7 @@ certificate	Subject	Imetnik potrdila
 	Text to place	Besedilo, ki bo vstavljeno
 	Text used as a clipping path cannot be moved with this selection.	Ta izbor ne omogoča premika besedila, ki deluje kot izrezovalna pot.
 	Text, marks and signatures become part of the page. Other comments stay editable.	Besedilo, oznake in podpisi postanejo del strani. Drugi komentarji ostanejo uredljivi.
-calendar weekday	Th	čet
+calendar weekday	Th	Če
 	TH and TD	TH in TD
 	TH and TD must be children of TR	TH in TD morata biti podelementa TR
 	Thai and Arabic use regular fallback fonts when available.	Kadar so na voljo, se pri tajskem in arabskem besedilu uporabijo običajne nadomestne pisave.
@@ -4245,7 +4243,7 @@ calendar weekday	Th	čet
 	Timed responses	Časovno omejeni odzivi
 	Timestamp	Časovni žig
 	Timestamp server	Strežnik časovnih žigov
-	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Za časovne žige ter podatke o preklicu je potrebna namizna aplikacija. Za podpis tukaj jih izklopite pod Nastavitve ▸ Podpisi.
+	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Za časovne žige ter podatke o preklicu je potrebna namizna aplikacija. Za podpis tukaj jih izklopite pod Nastavitve > Podpisi.
 	Tint Strength	Moč obarvanja
 	to	do
 	To change locked fields, also set Locked to No.	Če želite spremeniti zaklenjena polja, tudi možnost Zaklenjeno preklopite na Ne.
@@ -4452,9 +4450,9 @@ certificate	Version	Različica
 	View release page…	Odpri stran izdaje…
 	View revision {n}	Prikaži različico {n}
 	View signed version	Prikaži podpisano različico
-	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Pogled ▸ Mreža ({grid}) nariše mrežo prek strani; Pogled ▸ Pripni na mrežo ({snap}) poskrbi, da se vlečeno vodilo pripne nanjo.
-	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Pogled ▸ Vodila ({guides}) jih skrije ali pokaže; Pogled ▸ Počisti vodila odstrani vodila tega dokumenta. Vodila se nikoli ne shranijo v PDF.
-	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Pogled ▸ Ravnila ({rulers}) pokaže ravnilo nad stranmi in ob njih. S klikom v vogal med ravniloma preidete na naslednjo enoto, z desnim klikom na ravnilo pa enoto izberete.
+	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Pogled > Mreža ({grid}) nariše mrežo prek strani; Pogled > Pripni na mrežo ({snap}) poskrbi, da se vlečeno vodilo pripne nanjo.
+	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Z ukazom Pogled > Vodila ({guides}) skrijete ali prikažete vodila. Z ukazom Pogled > Odstrani vodila jih odstranite iz tega dokumenta. Vodila se nikoli ne shranijo v PDF.
+	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Pogled > Ravnila ({rulers}) pokaže ravnilo nad stranmi in ob njih. S klikom v vogal med ravniloma preidete na naslednjo enoto, z desnim klikom na ravnilo pa enoto izberete.
 	Viewing	Ogled
 	Viewport	Območje pogleda
 	Viewport rectangle in page points (x, y, width, height)	Pravokotnik pogleda v točkah strani (x, y, širina, višina)
@@ -4474,7 +4472,7 @@ certificate	Version	Različica
 	Waiting in the printer's queue	Čakanje v vrsti tiskalnika
 	Warm Sepia	Topla sepija
 	watermark	vodni žig
-calendar weekday	We	sre
+calendar weekday	We	Sr
 	Weak	Šibko
 	Welcome to PdfCraft	Dobrodošli v PdfCraft
 	What must go, and what the document is	Kaj je treba odstraniti in kakšen je dokument
